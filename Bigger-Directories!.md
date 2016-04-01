@@ -39,7 +39,7 @@ Then **file-Browse-Windows/Temp** and select *BiggerDirectories* to run.
 Windows will start once the program is closed. If there is a warning before clicking **NoLogon**, it's likely another file or folder in the Windows\Temp folder has been scheduled for deletion.
 Check the *PendingFileRenameOperations* value under the *HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager* for details.
 
-* Further development will be focussed towards integrating code functionality with the shell interface, particularly the Recycle Bin, as it is possible the $I info files may support long path names.
+* Further development will be focussed towards integrating code functionality with the shell interface, particularly the Recycle Bin:recycle:, as it is possible the $I info files may support long path names.
 
 * Code compiled in VS10 and G++ MinGW. Only tested on Win 7.
 
