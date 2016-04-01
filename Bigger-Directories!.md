@@ -2,42 +2,45 @@
 
 ## Description:
 A "retro" styled program for low level management of [long paths](http://stackoverflow.com/questions/31858373/program-to-create-and-move-a-pathname-with-more-than-260-characters-in-windows).
-http://stackoverflow.com/questions/31858373/program-to-create-and-move-a-pathname-with-more-than-260-characters-in-windows
-Installation: Extract binary to a folder or Desktop and run.
+
+## Installation: 
+Extract binary to a folder or Desktop and run.
 
 
-Capabilities:
-Makes a Folder Repository of created folders in Windows\Temp.
-Folder Repository Supports a folder base of 1000 directories.
-Folder Repository supports folder structures nested 2000 deep.
-Checks current folder structures before creating new ones.
-Limited rollback on error in tree creation.
-File drag drop from explorer into any subdirectory of C:\
-File move to Temp folder on Desktop.
-Permanent deletion of folders.
-DialogEx form size adjusts to various resolutions.
+##Capabilities:
+* Makes a Folder Repository of created folders in Windows\Temp.
+* Folder Repository Supports a folder base of 1000 directories.
+* Folder Repository supports folder structures nested 2000 deep.
+* Checks current folder structures before creating new ones.
+* Limited rollback on error in tree creation.
+* File drag drop from explorer into any subdirectory of C:\
+* File move to Temp folder on Desktop.
+* Permanent deletion of folders.
+* DialogEx form size adjusts to various resolutions.
 
-Limitations:
-The system file NTDLL is required for Folder Repository functions.
-Folder Creation limited to C:\.
-Certain Nodes in folder tree structures once added cannot be revisited.
-Symbolic links or Shell objects not handled.
-Folder drag drop from explorer not supported.
-Drag drop out to targets not supported.
+## Limitations:
+* The system file NTDLL is required for Folder Repository functions.
+* Folder Creation limited to C:\.
+* Certain Nodes in folder tree structures once added cannot be revisited.
+* Symbolic links or Shell objects not handled.
+* Folder drag drop from explorer not supported.
+* Drag drop out to targets not supported.
 
-Created files:
-BiggerDirectories.txt in Windows\Temp is the Folder Repository.
-Being a quasi "System" file it is recommended to retain if using directories created by this program.
-Userinitregerror.txt, Userinitreg.txt are created for the Logon function and are automatically removed.
+## Created files:
+* BiggerDirectories.txt in Windows\Temp is the Folder Repository.
+* Being a quasi "System" file it is recommended to retain if using directories created by this program.
+* Userinitregerror.txt, Userinitreg.txt are created for the Logon function and are automatically removed.
 
-Notes:
-The Logon directs the program to start before explorer. This was implemented as a shot in the dark as an answer to how certain APIs would not create long paths.
+## Notes:
+* The Logon directs the program to start before explorer. This was implemented as a shot in the dark as an answer to how certain APIs would not create long paths.
 It turns out the run at Logon facility is not necessary, furthermore its functionality, at least for Windows 7, is impaired. https://github.com/lmstearn/Bigger-Directories/issues/5
 If using it, the workaround for Windows 7 on a blank screen at logon is  CTRL-ALT-DEL and select the task manager.
 Then file-Browse-Windows Temp and run BiggerDirectories from there. Windows will start once the program is closed.
 If there is a warning before clicking NoLogon, it's likely another file or folder in the Windows\Temp folder has been scheduled for deletion.
 Check the PendingFileRenameOperations value under the HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager for details.
 
-Further development will be focussed towards integrating code functionality with the shell interface, particularly the Recycle Bin, as it is possible the $I info files may support long path names.
+* Further development will be focussed towards integrating code functionality with the shell interface, particularly the Recycle Bin, as it is possible the $I info files may support long path names.
 
-Code compiled in VS10 and G++ MinGW. Only tested on Win 7.
+* Code compiled in VS10 and G++ MinGW. Only tested on Win 7.
+
+___
