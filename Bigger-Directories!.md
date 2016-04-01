@@ -34,10 +34,10 @@ Extract binary to a folder or Desktop and run.
 ## Notes:
 * The Logon directs the program to start before explorer. This was implemented as a shot in the dark as an answer to how certain APIs would not create long paths.
 It turns out the run at Logon facility is not necessary, furthermore its functionality, at least for Windows 7, is [impaired](https://github.com/lmstearn/Bigger-Directories/issues/5).
-If using it, the workaround for Windows 7 on a blank screen at logon is  CTRL-ALT-DEL and select the task manager.
-Then file-Browse-Windows Temp and run BiggerDirectories from there. Windows will start once the program is closed.
-If there is a warning before clicking NoLogon, it's likely another file or folder in the Windows\Temp folder has been scheduled for deletion.
-Check the PendingFileRenameOperations value under the HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager for details.
+If using it, the workaround for Windows 7 on a blank screen at logon is *CTRL-ALT-DEL* and select the Task Manager.
+Then **file-Browse-Windows/Temp** and select *BiggerDirectories* to run.
+Windows will start once the program is closed. If there is a warning before clicking **NoLogon**, it's likely another file or folder in the Windows\Temp folder has been scheduled for deletion.
+Check the *PendingFileRenameOperations* value under the *HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager* for details.
 
 * Further development will be focussed towards integrating code functionality with the shell interface, particularly the Recycle Bin, as it is possible the $I info files may support long path names.
 
