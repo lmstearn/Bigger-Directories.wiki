@@ -26,9 +26,9 @@ Extract binary to a folder or Desktop and run.
 * Folder drag drop from explorer not supported.
 * Drag drop out to targets not supported.
 
-## Created files:
-* BiggerDirectories.txt in Windows\Temp is the Folder Repository.
-* Being a quasi "System" file it is recommended to retain if using directories created by this program.
+## Files Created:
+* BiggerDirectories.txt in Windows\Temp is the Folder Repository.  
+Being a quasi "System" file it is recommended to retain if using directories created by this program.
 * Userinitregerror.txt, Userinitreg.txt are created for the Logon function and are automatically removed.
 
 ## Notes:
