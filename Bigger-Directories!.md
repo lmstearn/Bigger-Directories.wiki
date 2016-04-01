@@ -29,7 +29,7 @@ Extract binary to a folder or Desktop and run.
 ## Files Created:
 * BiggerDirectories.txt in Windows\Temp is the Folder Repository.  
 Being a quasi "System" file it is recommended to retain if using directories created by this program.
-* Userinitregerror.txt, Userinitreg.txt are created for the Logon function and are automatically removed.
+* Userinitregerror.txt and Userinitreg.txt are created for the Logon function and are automatically removed.
 
 ## Notes:
 * The Logon directs the program to start before explorer. This was implemented as a shot in the dark as an answer to how certain APIs would not create long paths.
