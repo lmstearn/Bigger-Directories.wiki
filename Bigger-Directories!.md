@@ -43,4 +43,5 @@ Check the *PendingFileRenameOperations* value under the *HKEY_LOCAL_MACHINE\SYST
 
 * Code compiled in VS10 and G++ MinGW. Only tested on Win 7.
 
+* Download .exe alone [here](http://www.theassimilationlab.com/forums/files/file/1264-bigger-directories/).
 ___
