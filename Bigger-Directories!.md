@@ -16,7 +16,7 @@ Extract binary to a folder or Desktop and run.
 * File drag drop from explorer into any subdirectory of C:\
 * File move to Temp folder on Desktop.
 * Permanent deletion of folders.
-* DialogEx form size adjusts to various resolutions.
+* DialogEx form size adjusts to [various resolutions](http://stackoverflow.com/questions/35669717/dialogex-with-controls-resizing).
 
 ## Limitations:
 * The system file NTDLL is required for Folder Repository functions.
