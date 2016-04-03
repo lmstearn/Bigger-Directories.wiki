@@ -4,7 +4,7 @@
 A "retro" styled program for low level management of [long paths](http://stackoverflow.com/questions/31858373/program-to-create-and-move-a-pathname-with-more-than-260-characters-in-windows).
 
 ## Download & Installation:
-* Download .exe alone [here](http://www.theassimilationlab.com/forums/files/file/1264-bigger-directories/) and extract binary to a folder or Desktop and run.
+* Download .exe alone version [here](http://www.theassimilationlab.com/forums/files/file/1264-bigger-directories/) and extract binary to a folder or Desktop and run.
 
 
 ##Capabilities:
