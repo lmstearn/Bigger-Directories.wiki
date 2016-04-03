@@ -4,7 +4,8 @@
 A "retro" styled program for low level management of [long paths](http://stackoverflow.com/questions/31858373/program-to-create-and-move-a-pathname-with-more-than-260-characters-in-windows).
 
 ## Installation: 
-Extract binary to a folder or Desktop and run.
+Download 
+* Download .exe alone [here](http://www.theassimilationlab.com/forums/files/file/1264-bigger-directories/) and extract binary to a folder or Desktop and run.
 
 
 ##Capabilities:
@@ -42,6 +43,4 @@ Check the *PendingFileRenameOperations* value under the *HKEY_LOCAL_MACHINE\SYST
 * Further development will be focussed towards integrating code functionality with the shell interface, particularly the Recycle Bin:recycle:, as it is possible the $I info files may support long path names.
 
 * Code compiled in VS10 and G++ MinGW. Only tested on Win 7.
-
-* Download .exe alone [here](http://www.theassimilationlab.com/forums/files/file/1264-bigger-directories/).
 ___
