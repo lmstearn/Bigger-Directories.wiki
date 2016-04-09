@@ -32,6 +32,8 @@ Being a quasi "System" file it is recommended to retain if using directories cre
 * Userinitregerror.txt and Userinitreg.txt are created for the Logon function and are automatically removed.
 
 ## Notes:
+* Dragging in a folder from explorer to set current path is equivalent to setting the path lengths to short (ANSI).
+
 * The Logon directs the program to start before explorer. This was implemented as a shot in the dark as an answer to how certain APIs would not create long paths.
 It turns out the run at Logon facility is not necessary, furthermore its functionality, at least for Windows 7, is [impaired](https://github.com/lmstearn/Bigger-Directories/issues/5).
 If using it, the workaround for Windows 7 on a blank screen at logon is *CTRL-ALT-DEL* and select the Task Manager.
@@ -39,7 +41,7 @@ Then **file-Browse-Windows/Temp** and select *BiggerDirectories* to run.
 Windows will start once the program is closed. If there is a warning before clicking **NoLogon**, it's likely another file or folder in the Windows\Temp folder has been scheduled for deletion.
 Check the *PendingFileRenameOperations* value under the *HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager* for details.
 
-* Further development will be focussed towards integrating code functionality with the shell interface, particularly the Recycle Bin:recycle:, as it is possible the $I info files may support long path names.
+* Further development will be focused towards integrating code functionality with the shell interface, particularly the Recycle Bin:recycle:, as it is possible the $I info files may support long path names.
 
 * Code compiled in VS10 and G++ MinGW. Only tested on Win 7.
 ___
