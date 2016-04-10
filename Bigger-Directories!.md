@@ -8,7 +8,7 @@ A "retro" styled program for low level management of [long paths](http://stackov
 
 
 ##Capabilities:
-* Makes a Folder Repository of created folders in Windows\Temp.
+* Creates a Folder Repository of created folders in Windows\Temp.
 * Folder Repository Supports a folder base of 1000 directories.
 * Folder Repository supports folder structures nested 2000 deep.
 * Checks current folder structures before creating new ones.
