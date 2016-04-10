@@ -13,17 +13,17 @@ A "retro" styled program for low level management of [long paths](http://stackov
 * Folder Repository supports folder structures nested 2000 deep.
 * Checks current folder structures before creating new ones.
 * Limited rollback on error in tree creation.
-* File drag drop from explorer into any subdirectory of C:\
+* File drag drop from explorer into any subdirectory of a drive root path
 * File move to Temp folder on Desktop.
 * Permanent deletion of folders.
 * DialogEx form size adjusts to [various resolutions](http://stackoverflow.com/questions/35669717/dialogex-with-controls-resizing).
 
 ## Limitations:
 * The system file NTDLL is required for Folder Repository functions.
-* Folder Creation limited to C:\.
+* Folder Creation limited to only at the drive root path.
 * Certain Nodes in folder tree structures once added cannot be revisited.
 * Symbolic links or Shell objects not handled.
-* Folder drag drop from explorer not supported.
+* Folder drag drop from explorer only supported to set folder path at root.
 * Drag drop out to targets not supported.
 
 ## Files Created:
