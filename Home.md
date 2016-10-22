@@ -38,7 +38,6 @@ Being a quasi "System" file it is recommended to retain if using directories cre
 It turns out the run at Logon facility is not necessary, furthermore its functionality, at least for Windows 7, is [impaired](https://github.com/lmstearn/Bigger-Directories/issues/5).
 If using it, the workaround for Windows 7 on a blank screen at logon is *CTRL-ALT-DEL* and select the Task Manager.
 Then **file-Browse-Windows/Temp** and select *BiggerDirectories* to run. (Note: If Userinit is run instead, the Userinit value under *HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon* will have to be manually modified with its default value of *Userinit.exe*.)
-
 Windows will start once the program is closed. If there is a warning before clicking **NoLogon**, it's likely another file or folder in the Windows\Temp folder has been scheduled for deletion.
 Check the *PendingFileRenameOperations* value under the *HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager* for details.
 
