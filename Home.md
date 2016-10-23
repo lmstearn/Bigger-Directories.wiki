@@ -41,7 +41,7 @@ Then **file-Browse-Windows/Temp** and select *BiggerDirectories* to run. (Note: 
 Windows will start once the program is closed. If there is a warning before clicking **NoLogon**, it's likely another file or folder in the Windows\Temp folder has been scheduled for deletion.
 Check the *PendingFileRenameOperations* value under the *HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager* for details.
 
-*An issue with OpenProcess has cropped up on W10 Home edition.
+* An [issue](https://github.com/lmstearn/Bigger-Directories/issues/8) with OpenProcess has cropped up on a W10 Home edition rig.
 
 * Further development will be focused towards integrating code functionality with the shell interface, particularly the Recycle Bin:recycle:, as it is possible the $I info files may support long path names.
 
