@@ -43,5 +43,5 @@ Check the *PendingFileRenameOperations* value under the *HKEY_LOCAL_MACHINE\SYST
 
 * Further development will be focused towards integrating code functionality with the shell interface, particularly the Recycle Bin:recycle:, as it is possible the $I info files may support long path names.
 
-* Code originally compiled in VS10 (Win 7). Tested on G++ MinGW and recompiled in VS2015 (Win 8.11- later W10 Pro & Home).
+* Code originally compiled in VS10 (Win 7). Tested on G++ MinGW and recompiled in VS2015 (WinXPSP3, Win 8.11- later W10 Pro & Home).
 ___
